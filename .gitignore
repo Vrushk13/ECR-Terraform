@@ -1,0 +1,12 @@
+# Terraform files
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
+
+# Ignore any crash logs or plan files
+*.tfplan
+*.log
+
+# Optional: local environment files
+*.env
